@@ -1,7 +1,6 @@
 # CoreVision: Heterogeneous SoC CNN Accelerator
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![arXiv](https://img.shields.io/badge/arXiv-2611.14495-b31b1b.svg)](https://arxiv.org/abs/2611.14495)
 
 ## Overview
 
@@ -25,7 +24,6 @@ The original 2D accelerator demonstrates low-latency FPGA image processing, BRAM
 - [Resource Utilization](#resource-utilization)
 - [Current Status](#current-status)
 - [Setup & Usage](#setup--usage)
-- [Successor Work](#successor-work)
 - [Citation](#citation)
 - [License](#license)
 
@@ -324,12 +322,6 @@ With compute capacity unchanged at 54 DSP-backed MACs, the K−1 implementation 
 
 ---
 
-## Successor Work
-
-The sparse zero-skipping engine SkipLane builds on this design. Paper: *SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs* ([arXiv:2611.14495](https://arxiv.org/abs/2611.14495)). Code release planned for January 2027.
-
----
-
 ## Citation
 
 If you use this repository, please cite it as below (metadata is also in [`CITATION.cff`](CITATION.cff)):
@@ -346,6 +338,8 @@ If you use this repository, please cite it as below (metadata is also in [`CITAT
 ```
 
 ---
+
+This work is continued in SkipLane, described in the paper "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs" ([arXiv:2611.14495](https://arxiv.org/abs/2611.14495)).
 
 ## License
 
