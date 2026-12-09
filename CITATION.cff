@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "CoreVision: Heterogeneous SoC CNN Accelerator"
+type: software
+authors:
+  - family-names: Saboo
+    given-names: Aditya
+    affiliation: Indian Institute of Technology Indore
+  - family-names: Verma
+    given-names: Pratibha
+    affiliation: Indian Institute of Technology Indore
+version: 3.0.0
+license: Apache-2.0
+repository-code: "https://github.com/adityasaboo10/Heterogeneous-SoC-CNN-Accelerator"
+abstract: >-
+  Hardware-software co-design of custom convolution and CNN acceleration on the
+  Xilinx PYNQ-Z2 SoC: a configurable signed 2D convolution accelerator and a
+  LeNet-5 CNN accelerator with six parallel vector engines, K-1 line buffering,
+  AXI4-Lite runtime control and AXI4-Stream DMA. Conv1 and Conv2 run in
+  programmable logic; pooling, fully connected layers and prediction run on the
+  ARM Cortex-A9.
+keywords:
+  - FPGA
+  - CNN accelerator
+  - PYNQ-Z2
+  - Zynq
+  - LeNet-5
+  - Verilog
+  - hardware-software co-design
