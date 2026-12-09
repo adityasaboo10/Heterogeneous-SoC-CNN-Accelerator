@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo
 
 `timescale 1 ns / 1 ps
 
