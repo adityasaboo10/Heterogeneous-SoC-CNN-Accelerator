@@ -1,5 +1,8 @@
 # CoreVision: Heterogeneous SoC CNN Accelerator
 
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.14495-b31b1b.svg)](https://arxiv.org/abs/2611.14495)
+
 ## Overview
 
 CoreVision is a hardware-software co-design project that implements custom convolution and CNN acceleration on the **Xilinx PYNQ-Z2 SoC**. The repository now contains two related accelerator generations:
@@ -22,6 +25,9 @@ The original 2D accelerator demonstrates low-latency FPGA image processing, BRAM
 - [Resource Utilization](#resource-utilization)
 - [Current Status](#current-status)
 - [Setup & Usage](#setup--usage)
+- [Successor Work](#successor-work)
+- [Citation](#citation)
+- [License](#license)
 
 ---
 
@@ -315,3 +321,33 @@ With compute capacity unchanged at 54 DSP-backed MACs, the K−1 implementation 
 2. Use the same LeNet-5 overlay and model parameter files described above.
 3. Run `software/lenet5/demo_live.py` in Jupyter.
 4. Draw or show a digit inside the capture region to view the predicted class and confidence.
+
+---
+
+## Successor Work
+
+The sparse zero-skipping engine SkipLane builds on this design. Paper: *SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs* ([arXiv:2611.14495](https://arxiv.org/abs/2611.14495)). Code release planned for January 2027.
+
+---
+
+## Citation
+
+If you use this repository, please cite it as below (metadata is also in [`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{saboo_verma_2026_corevision,
+  author    = {Saboo, Aditya and Verma, Pratibha},
+  title     = {{CoreVision: Heterogeneous SoC CNN Accelerator}},
+  year      = {2026},
+  version   = {3.0.0},
+  publisher = {GitHub},
+  url       = {https://github.com/adityasaboo10/Heterogeneous-SoC-CNN-Accelerator},
+  note      = {Indian Institute of Technology Indore. Licensed under Apache-2.0}
+}
+```
+
+---
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
