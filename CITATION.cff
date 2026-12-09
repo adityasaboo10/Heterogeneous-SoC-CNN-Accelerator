@@ -5,10 +5,6 @@ type: software
 authors:
   - family-names: Saboo
     given-names: Aditya
-    affiliation: Indian Institute of Technology Indore
-  - family-names: Verma
-    given-names: Pratibha
-    affiliation: Indian Institute of Technology Indore
 version: 3.0.0
 license: Apache-2.0
 repository-code: "https://github.com/adityasaboo10/Heterogeneous-SoC-CNN-Accelerator"

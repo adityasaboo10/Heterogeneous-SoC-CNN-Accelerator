@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 module ReadController #(parameter PIXW = 8, parameter K_size = 3, parameter LB_size = 256)
                  (input clk_50M,
                   input rst,

@@ -335,14 +335,13 @@ The sparse zero-skipping engine SkipLane builds on this design. Paper: *SkipLane
 If you use this repository, please cite it as below (metadata is also in [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
-@software{saboo_verma_2026_corevision,
-  author    = {Saboo, Aditya and Verma, Pratibha},
+@software{saboo_2026_corevision,
+  author    = {Saboo, Aditya},
   title     = {{CoreVision: Heterogeneous SoC CNN Accelerator}},
   year      = {2026},
   version   = {3.0.0},
   publisher = {GitHub},
-  url       = {https://github.com/adityasaboo10/Heterogeneous-SoC-CNN-Accelerator},
-  note      = {Indian Institute of Technology Indore. Licensed under Apache-2.0}
+  url       = {https://github.com/adityasaboo10/Heterogeneous-SoC-CNN-Accelerator}
 }
 ```
 

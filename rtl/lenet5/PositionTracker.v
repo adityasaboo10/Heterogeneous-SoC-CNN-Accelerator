@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 `timescale 1ns / 1ps
 //between rd_start and a valid pixel generation there is delay of 4 clk cycles
 module PositionTracker #(

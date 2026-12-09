@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 (* keep_hierarchy = "yes" *) module Vector_Engine #(parameter PIXW = 8, 
                            parameter Output_Width = 32,
                            parameter Kernel_size = 3

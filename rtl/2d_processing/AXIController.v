@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 //In the start all 4 LBs fill one by one
     //After that each row fills with new set of pixels
     

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 //After master start we need 1 clk - cycle delay to start latching data correctly
 //Pipelines everything together
 module Pipelining#(parameter PIXW = 8, 

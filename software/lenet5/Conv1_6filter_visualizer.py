@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+# Copyright 2026 Aditya Saboo
 """
 Complete Conv1 6-Filter Hardware Accelerator Benchmark & Visualizer
 ===================================================================

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+# Copyright 2026 Aditya Saboo
 from pynq import Overlay, allocate
 import numpy as np
 import time

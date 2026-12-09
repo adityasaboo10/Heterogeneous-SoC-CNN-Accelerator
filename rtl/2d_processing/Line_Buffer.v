@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
+// Copyright 2026 Aditya Saboo
 //LINE_Buffer must be reset before using again 
 
 module Line_Buffer #(parameter PIXW = 8, LB_size = 256)
