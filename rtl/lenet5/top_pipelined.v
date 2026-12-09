@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 module top_pipelined#(parameter PIXW = 8, 
                       parameter LB_size = 256,
                       parameter K_size = 3 //size of kernel is 3x3

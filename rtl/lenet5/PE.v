@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 `timescale 1ns / 1ps
 (* use_dsp = "yes" *)
 

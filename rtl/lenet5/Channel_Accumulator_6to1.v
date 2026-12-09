@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 module Channel_Accumulator_6to1 #(
     parameter Output_Width = 32, 
     parameter NUM_ENGINES  = 6, 

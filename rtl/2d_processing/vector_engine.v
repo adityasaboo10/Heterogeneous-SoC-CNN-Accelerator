@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
     //After Enable is set high, delay of 1 clk we will get result on the second clk and done is indicated high
     `timescale 1ns / 1ps
     //Each vector engine would get input pixels need for 1 convolution 

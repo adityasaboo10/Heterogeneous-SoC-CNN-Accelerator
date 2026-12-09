@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 # =============================================================================
 # PYNQ-Z2 LIVE WEBCAM DIGIT CLASSIFIER - OPTIMIZED VERSION
 # =============================================================================

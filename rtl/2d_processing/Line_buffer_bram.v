@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 module Line_Buffer #(parameter PIXW = 8, LB_size = 256)
    (input clk_50M,
     input rst, // active low

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 """
 PYNQ-Z2 variable-width CNN accelerator test
 =============================================

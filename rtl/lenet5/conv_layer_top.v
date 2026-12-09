@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 module conv_layer_top #(parameter PIXW=8, K_size=3, Lb_size=256, Output_Width=32, NUM_ENGINES = 6)
    (input clk_50M, input rst, input master_start,
     input [(6*PIXW)-1:0] s_axis_tdata,   // 48-bit, 6 channels

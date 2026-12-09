@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 Aditya Saboo, Pratibha Verma, IIT Indore
 //In the start all 2 LBs fill one by one
 //After that each pixels goes to te,p buffer and moves internally
 /*
